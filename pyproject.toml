@@ -1,0 +1,22 @@
+[project]
+name = "retinal-vessels"
+version = "0.1.0"
+description = "Threshold-based morphological retinal vessel segmentation with OpenCV"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "opencv-python-headless>=4.8"]
+
+[project.scripts]
+retinal-vessels = "retinal_vessels.cli:main"
+
+[tool.setuptools]
+packages = ["retinal_vessels"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
